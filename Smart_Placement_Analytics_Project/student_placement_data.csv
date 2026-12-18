@@ -1,0 +1,21 @@
+student_id,student_name,program,cgpa,attendance_pct,skills,preferred_domain,internship,certification,package_lpa
+STU001,Aarav Sharma,MBA,8.2,78,Excel;Power BI;Communication,Marketing,1,1,6.0
+STU002,Diya Verma,MBA,7.1,69,Excel;Digital Marketing;SEO,Marketing,0,1,4.2
+STU003,Kabir Singh,MBA,8.8,85,Python;SQL;Power BI,Analytics,1,1,7.5
+STU004,Meera Gupta,MBA,6.4,61,Excel;Communication,HR,0,0,3.2
+STU005,Ishaan Kumar,MBA,7.8,74,Excel;Financial Modelling;Power BI,Finance,1,1,5.8
+STU006,Ananya Das,MBA,8.5,82,Python;SQL;Excel,Analytics,1,1,7.0
+STU007,Rohan Patel,MBA,6.9,66,Social Media;SEO;Communication,Marketing,0,1,4.0
+STU008,Sara Khan,MBA,9.0,90,Excel;Power BI;Communication;SQL,Analytics,1,1,8.0
+STU009,Vivaan Roy,MBA,7.3,71,Excel;Recruitment;Communication,HR,1,0,4.5
+STU010,Ira Mishra,MBA,8.1,79,Financial Modelling;Excel;Communication,Finance,1,1,6.2
+STU011,Aditya Nair,MBA,5.9,55,Excel,Finance,0,0,2.8
+STU012,Tara Joshi,MBA,7.6,73,Digital Marketing;SEO;Power BI,Marketing,1,1,5.4
+STU013,Arjun Mehta,MBA,8.7,88,Python;SQL;Machine Learning,Analytics,1,1,8.5
+STU014,Nisha Paul,MBA,6.7,64,Recruitment;Excel;Communication,HR,0,1,3.8
+STU015,Dev Shah,MBA,7.9,76,Excel;Financial Modelling;Power BI,Finance,1,1,6.1
+STU016,Maya Sinha,MBA,8.3,81,Digital Marketing;SEO;Social Media,Marketing,1,1,6.5
+STU017,Reyansh Bose,MBA,6.2,59,Excel;Communication,HR,0,0,3.0
+STU018,Kiara Rao,MBA,8.9,87,Python;SQL;Power BI,Analytics,1,1,8.2
+STU019,Neil Thomas,MBA,7.0,68,Excel;Recruitment;Communication,HR,1,0,4.1
+STU020,Aditi Jain,MBA,8.0,77,Digital Marketing;SEO;Excel,Marketing,1,1,6.0
